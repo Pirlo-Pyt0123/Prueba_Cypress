@@ -1,0 +1,23 @@
+{
+  "name": "pruebacypress",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:caso1": "cypress run --spec cypress/e2e/caso1_validar_pagina.cy.js",
+    "cy:run:caso2": "cypress run --spec cypress/e2e/caso2_registro_usuario.cy.js",
+    "cy:run:caso3": "cypress run --spec cypress/e2e/caso3_compra_ropa.cy.js",
+    "cy:run:caso3b": "cypress run --spec cypress/e2e/caso3b_compra_hombre.cy.js",
+    "cy:run:caso4": "cypress run --spec cypress/e2e/caso4_compra_ninos.cy.js",
+    "cy:run:caso5": "cypress run --spec cypress/e2e/caso5_logout.cy.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}

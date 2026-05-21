@@ -1,0 +1,29 @@
+{
+  "nuevoUsuario": {
+    "nombre": "Test Automation",
+    "email": "CAMBIAR_ESTE_EMAIL@mailtest.com",
+    "password": "Test1234!",
+    "firstName": "Test",
+    "lastName": "Automation",
+    "dia": "15",
+    "mes": "May",
+    "anio": "1990",
+    "address": "123 Test Street",
+    "country": "United States",
+    "state": "California",
+    "city": "Los Angeles",
+    "zipcode": "90001",
+    "mobile": "1234567890"
+  },
+  "usuarioExistente": {
+    "email": "elmerve77@gmail.com",
+    "password": "Hola123"
+  },
+  "tarjeta": {
+    "nombre": "Test Automation",
+    "numero": "4111111111111111",
+    "cvc": "111",
+    "mes": "12",
+    "anio": "2030"
+  }
+}
